@@ -1,89 +1,93 @@
 <div align="center">
 
-# 0xENTYPER
+# ENTYPER
 
-**Product engineer building AI, SaaS, fintech, and data-intensive products.**
+**Product engineer. I design, build and ship AI and fintech products, from the first screen to production.**
 
-[Portfolio](https://entyper.dev) · [X](https://x.com/entyper) · [Live products](#selected-products) · [Engineering labs](#engineering-labs)
+[Portfolio](https://entyper.dev) · [Email](mailto:entyperx@gmail.com) · [Telegram](https://t.me/entyper_faq) · [X](https://x.com/entyper)
 
 </div>
 
-<a href="https://entyper.dev">
-  <img src="assets/product-systems.svg" width="100%" alt="0xENTYPER product systems: data, protocol logic, product workflows and production delivery">
-</a>
+Three live products, each built end to end by one person: product decisions, interface, backend, payments, data and infrastructure.
 
-I work from the product decision down to the infrastructure: interface design, application architecture, AI workflows, payments, data quality, automation, and production delivery.
+## In production
 
-## Selected products
+| Product | What it is | Visitors, 30 days | Requests, 30 days | Also measured |
+| --- | --- | ---: | ---: | --- |
+| [ElonTracker](https://elon-tracker.com) | AI analytics for prediction markets | **3.62K** | **165.98K** | $68K user-generated volume, 688 Telegram users |
+| [PNLFlex](https://pnlflex.xyz) | Wallet intelligence and a chart studio | **1.83K** | **30.25K** | 5 market ecosystems, 28 focused tests |
+| [Baggy](https://baggyapp.win) | Token discovery, launch and trading | **1.29K** | **18.17K** | Web app, Telegram bot, EVM launchpad protocol |
+
+<sub>Unique visitors and edge requests from Cloudflare. PNLFlex and Baggy: October 27 to November 26, 2026. ElonTracker: September 7 to October 7, 2026. Volume and Telegram figures published April 21, 2026.</sub>
+
+## Case studies
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/0xENTYPER/pnlflex"><img src="assets/pnlflex-home.png" width="100%" alt="PNLFlex wallet intelligence interface"></a>
-      <h3><a href="https://github.com/0xENTYPER/pnlflex">PNLFlex</a></h3>
-      <p>Wallet intelligence and a visual publishing studio for creators.</p>
-      <p><strong>Role:</strong> Product · Design · Frontend · Backend · Infrastructure</p>
-      <p><a href="https://pnlflex.xyz">Live product</a> · Multi-chain market data · Shareable visual output</p>
+      <a href="https://entyper.dev/elon-tracker.html"><img src="assets/elontracker-home.png" width="100%" alt="ElonTracker AI analytics product"></a>
+      <h3><a href="https://entyper.dev/elon-tracker.html">ElonTracker</a></h3>
+      <p>AI-assisted research for post-count prediction markets: live activity, history, market prices and signals in one place.</p>
+      <p><strong>I built:</strong> the web app, the AI signal pipeline, Stripe subscriptions with webhook-driven access, Telegram delivery.</p>
+      <p><a href="https://elon-tracker.com">Live product</a> · <a href="https://github.com/0xENTYPER/elon-tracker">Repository</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/0xENTYPER/baggy"><img src="assets/baggy-feed.png" width="100%" alt="Baggy multi-chain token discovery feed"></a>
-      <h3><a href="https://github.com/0xENTYPER/baggy">Baggy</a></h3>
-      <p>Multi-chain token discovery, launch, trading, and portfolio context.</p>
-      <p><strong>Role:</strong> Product · Design · Full stack · Protocol UX</p>
-      <p><a href="https://baggyapp.win">Live product</a> · Web and Telegram · Launch infrastructure</p>
+      <a href="https://entyper.dev/baggy.html"><img src="assets/baggy-feed.png" width="100%" alt="Baggy multi-chain token discovery feed"></a>
+      <h3><a href="https://entyper.dev/baggy.html">Baggy</a></h3>
+      <p>A non-custodial, multi-chain product for finding, launching and trading tokens on the web and inside Telegram.</p>
+      <p><strong>I built:</strong> the web app, the <a href="https://github.com/0xENTYPER/baggy-telegram-bot">Telegram bot</a> and Mini App, and the <a href="https://github.com/0xENTYPER/baggy-launchpad-protocol">Solidity launchpad</a>.</p>
+      <p><a href="https://baggyapp.win">Live product</a> · <a href="https://github.com/0xENTYPER/baggy">Repository</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/0xENTYPER/elon-tracker"><img src="assets/elontracker-home.png" width="100%" alt="ElonTracker AI analytics product"></a>
-      <h3><a href="https://github.com/0xENTYPER/elon-tracker">ElonTracker</a></h3>
-      <p>AI analytics for prediction markets with paid access and Telegram delivery.</p>
-      <p><strong>Role:</strong> Product · AI pipeline · Billing · Analytics</p>
-      <p><a href="https://elon-tracker.com">Live product</a> · Stripe subscriptions · Production signals</p>
+      <a href="https://entyper.dev/pnlflex.html"><img src="assets/pnlflex-home.png" width="100%" alt="PNLFlex wallet intelligence interface"></a>
+      <h3><a href="https://entyper.dev/pnlflex.html">PNLFlex</a></h3>
+      <p>Wallet intelligence and a visual studio that turns onchain research into charts creators can publish.</p>
+      <p><strong>I built:</strong> product, design, frontend, backend and infrastructure.</p>
+      <p><a href="https://pnlflex.xyz">Live product</a> · <a href="https://github.com/0xENTYPER/pnlflex">Repository</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/0xENTYPER/shared-ai-operations-room"><img src="assets/relay-room.png" width="100%" alt="Relay Room shared AI operations workspace"></a>
-      <h3><a href="https://github.com/0xENTYPER/shared-ai-operations-room">Relay Room</a></h3>
-      <p>A shared operations room for AI work that needs state, handoff, and control.</p>
-      <p><strong>Role:</strong> Product concept · UX · Realtime architecture</p>
-      <p>Shared state · Approval gates · Durable decision log</p>
+      <a href="https://entyper.dev/relay-room.html"><img src="assets/relay-room.png" width="100%" alt="Relay Room shared AI operations workspace"></a>
+      <h3><a href="https://entyper.dev/relay-room.html">Relay Room</a></h3>
+      <p>A shared room where a team supervises AI work together, with handoff and an approval queue. Functional MVP.</p>
+      <p><strong>I built:</strong> product concept, UX and the realtime architecture on Cloudflare Durable Objects.</p>
+      <p><a href="https://github.com/0xENTYPER/shared-ai-operations-room">Repository</a></p>
     </td>
   </tr>
 </table>
 
-## AI systems
+## What I can build for you
 
-| Product | Workflow | Engineering boundary |
-| --- | --- | --- |
-| [Reply Ops](https://github.com/0xENTYPER/reply-ops) | Research, generation, ranking, approval, browser execution | Local-first context and explicit human approval |
-| [Scout Agent](https://github.com/0xENTYPER/scout-agent) | Web QA, evidence capture, isolated repair candidates | Bounded authority and repeatable verification |
-| [Treasury Manager](https://github.com/0xENTYPER/orbio-agent-treasury-manager) | Agent treasury policy and paid-action review | Budgets, policy checks, and approval before execution |
-
-## Production evidence
-
-| | Evidence |
-| --- | --- |
-| **Live systems** | [PNLFlex](https://pnlflex.xyz) · [Baggy](https://baggyapp.win) · [ElonTracker](https://elon-tracker.com) |
-| **Verification** | 70 highlighted checks across product logic, gateways, AI operations, and calculation engines |
-| **AI controls** | Approval gates, bounded repairs, cancellation, retries, and auditable state |
-| **Infrastructure** | Cloudflare Workers, Stripe, Telegram, browser automation, SQLite, PostgreSQL, and onchain providers |
-| **Network coverage** | Ethereum, Base, BNB Chain, Arbitrum, Optimism, Polygon, Avalanche, and Solana |
+- **A product from zero to launch.** Scope, interface, backend, billing and deployment handled by one person.
+- **AI agents that are safe to run.** Approval gates, bounded repairs, spend limits and a decision log. See [Reply Ops](https://github.com/0xENTYPER/reply-ops), [Scout](https://github.com/0xENTYPER/scout-agent) and [Treasury Manager](https://github.com/0xENTYPER/orbio-agent-treasury-manager).
+- **Onchain data and trading products.** Multi-chain market data, wallet PnL, token launches and non-custodial trading across EVM networks and Solana.
+- **Payments and Telegram.** Stripe subscriptions where signed webhooks decide access, plus Telegram bots and Mini Apps with verified identity.
 
 ## Engineering labs
 
-| Repository | What it investigates |
+Small open-source implementations of the hard parts behind the products above.
+
+| Repository | What it solves |
 | --- | --- |
-| [web3-observability-lab](https://github.com/0xENTYPER/web3-observability-lab) | Provider availability, latency, data drift, cache behavior, and operational evidence |
-| [stripe-web3-entitlements](https://github.com/0xENTYPER/stripe-web3-entitlements) | Turning verified billing events into durable product access |
-| [wallet-pnl-lab](https://github.com/0xENTYPER/wallet-pnl-lab) | Realized PnL without inventing missing cost basis |
-| [arbitrage-betting-engine](https://github.com/0xENTYPER/arbitrage-betting-engine) | Executable cross-book arbitrage with worst-case payout proofs |
-| [multi-chain-token-resolver](https://github.com/0xENTYPER/multi-chain-token-resolver) | One defensible market snapshot across EVM and Solana |
-| [bonding-curve-simulator](https://github.com/0xENTYPER/bonding-curve-simulator) | Keeping frontend quotes consistent with contract economics |
+| [web3-observability-lab](https://github.com/0xENTYPER/web3-observability-lab) | Catches stale, partial or conflicting market data behind a 200 response |
+| [multi-chain-token-resolver](https://github.com/0xENTYPER/multi-chain-token-resolver) | Token identity across EVM and Solana without trusting symbols or one provider |
+| [onchain-market-data-pipeline](https://github.com/0xENTYPER/onchain-market-data-pipeline) | Inconsistent market feeds normalized into one testable contract |
+| [wallet-pnl-lab](https://github.com/0xENTYPER/wallet-pnl-lab) | Realized PnL that shows its matching rules, exclusions and coverage |
+| [bonding-curve-simulator](https://github.com/0xENTYPER/bonding-curve-simulator) | Launch economics modelled before they become contract parameters |
+| [stripe-web3-entitlements](https://github.com/0xENTYPER/stripe-web3-entitlements) | Billing events turned into access that survives retries and cancellations |
+| [cloudflare-web3-api-gateway](https://github.com/0xENTYPER/cloudflare-web3-api-gateway) | Edge layer with caching, fallback and source metadata for onchain providers |
+| [telegram-miniapp-starter](https://github.com/0xENTYPER/telegram-miniapp-starter) | Verified Telegram identity and a predictable mobile shell |
+| [arbitrage-betting-engine](https://github.com/0xENTYPER/arbitrage-betting-engine) | Cross-book arbitrage sized with a worst-case payout, or rejected with a reason |
 
-## Selected stack
+## Stack
 
-`TypeScript` · `React` · `Cloudflare Workers` · `Node.js` · `Python` · `Playwright` · `PostgreSQL` · `SQLite` · `Stripe` · `Telegram` · `Solidity`
+`TypeScript` · `React` · `Node.js` · `Python` · `Cloudflare Workers` · `PostgreSQL` · `SQLite` · `Stripe` · `Telegram` · `Playwright` · `Solidity`
 
----
+## Work with me
 
-Built by [0xENTYPER](https://github.com/0xENTYPER)
+Have a product to build or fix? Tell me what it is and where it is stuck.
+
+- Email: [entyperx@gmail.com](mailto:entyperx@gmail.com)
+- Telegram: [@entyper_faq](https://t.me/entyper_faq)
+- Portfolio: [entyper.dev](https://entyper.dev)
