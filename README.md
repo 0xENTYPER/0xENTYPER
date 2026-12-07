@@ -1,8 +1,6 @@
-<img src="assets/banner.png" width="100%" alt="entyper(t) = e^-t · trenches + (1 − e^-t) · AI. Figure 1. one trencher, retrained on AI. still converging">
+<img src="assets/header.gif" width="100%" alt="ENTYPER. Product engineer. AI products, iOS apps, fintech. Figure 1. built end to end by one person">
 
 <div align="center">
-
-# ENTYPER
 
 **Product engineer. I design, build and ship AI products, iOS apps and fintech, from the first screen to production.**
 
