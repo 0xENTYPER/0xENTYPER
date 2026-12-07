@@ -1,5 +1,7 @@
 <div align="center">
 
+<a href="https://github.com/0xENTYPER/stackspin"><img src="assets/entyper-bust.gif" width="240" alt="ENTYPER avatar as a spinning 3D pixel bust, made with stackspin"></a>
+
 # ENTYPER
 
 **Product engineer. I design, build and ship AI and fintech products, from the first screen to production.**
@@ -64,6 +66,10 @@ Three live products, each built end to end by one person: product decisions, int
 - **Onchain data and trading products.** Multi-chain market data, wallet PnL, token launches and non-custodial trading across EVM networks and Solana.
 - **Payments and Telegram.** Stripe subscriptions where signed webhooks decide access, plus Telegram bots and Mini Apps with verified identity.
 
+## Open source
+
+**[stackspin](https://github.com/0xENTYPER/stackspin)** is an agent skill for Claude Code, Codex and Cursor that turns a word, a logo or any picture into a spinning fake-3D pixel object. One input, one command, no 3D engine. The avatar at the top of this page was made with it.
+
 ## Engineering labs
 
 Small open-source implementations of the hard parts behind the products above.
@@ -90,4 +96,5 @@ Have a product to build or fix? Tell me what it is and where it is stuck.
 
 - Email: [entyperx@gmail.com](mailto:entyperx@gmail.com)
 - Telegram: [@entyper_faq](https://t.me/entyper_faq)
+- X: [@entyper](https://x.com/entyper)
 - Portfolio: [entyper.dev](https://entyper.dev)
