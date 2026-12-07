@@ -1,4 +1,4 @@
-<img src="assets/header.gif" width="100%" alt="ENTYPER. Product engineer. AI products, iOS apps, fintech. Figure 1. built end to end by one person">
+<img src="assets/header.png" width="100%" alt="ENTYPER. Product engineer. AI products, iOS apps, fintech. Figure 1. built end to end by one person">
 
 <div align="center">
 
