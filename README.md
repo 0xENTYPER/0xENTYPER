@@ -4,13 +4,21 @@
 
 # ENTYPER
 
-**Product engineer. I design, build and ship AI and fintech products, from the first screen to production.**
+**Product engineer. I design, build and ship AI products, iOS apps and fintech, from the first screen to production.**
 
 [Portfolio](https://entyper.dev) · [Email](mailto:entyperx@gmail.com) · [Telegram](https://t.me/entyper_faq) · [X](https://x.com/entyper)
 
 </div>
 
-Three live products, each built end to end by one person: product decisions, interface, backend, payments, data and infrastructure.
+Three live web products and an iOS app approved for the App Store, each built end to end by one person: product decisions, interface, backend, payments, data and infrastructure.
+
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center"><h3><a href="#in-production">Web products</a></h3>AI analytics, wallet intelligence and trading, live with real traffic</td>
+    <td width="33%" valign="top" align="center"><h3><a href="#ios-apps">iOS apps</a></h3>Native SwiftUI, from the first screen to App Review</td>
+    <td width="33%" valign="top" align="center"><h3><a href="#design-and-open-source">Design and open source</a></h3>Visual tools and agent skills anyone can install</td>
+  </tr>
+</table>
 
 ## In production
 
@@ -21,6 +29,28 @@ Three live products, each built end to end by one person: product decisions, int
 | [Baggy](https://baggyapp.win) | Token discovery, launch and trading | **1.29K** | **18.17K** | Web app, Telegram bot, EVM launchpad protocol |
 
 <sub>Unique visitors and edge requests from Cloudflare. PNLFlex and Baggy: October 27 to November 26, 2026. ElonTracker: September 7 to October 7, 2026. Volume and Telegram figures published April 21, 2026.</sub>
+
+## iOS apps
+
+<a href="#ios-apps"><img src="assets/pom-appstore.jpg" width="100%" alt="POM: daily habits. App Store screenshots: habits with a fluffy friend, every habit earns coins, dress Pom your way, build a cozy room"></a>
+
+### POM: daily habits
+
+A habit tracker with a companion you raise by showing up. Every check-in earns coins for Pom's skins, hats and room. **Approved by App Review in December 2026, App Store launch coming up.**
+
+**I built:** the whole app in native SwiftUI for iOS 17 and later. Home Screen widget, streaks and reminders, steps from Apple Health, iCloud sync without an account, a Plus subscription and cosmetic packs on StoreKit, and 18 languages. The brand, the icon and these App Store screenshots are mine too.
+
+## Design and open source
+
+<a href="https://github.com/0xENTYPER/stackspin"><img src="https://raw.githubusercontent.com/0xENTYPER/stackspin/main/media/showcase.gif" width="100%" alt="stackspin: the word STACKSPIN and six pixel icons spinning as solid 3D objects"></a>
+
+### [stackspin](https://github.com/0xENTYPER/stackspin)
+
+An agent skill for Claude Code, Codex and Cursor that turns a word, a logo or any picture into a spinning fake-3D pixel object. One input, one command, no 3D engine. The avatar at the top of this page was made with it.
+
+```bash
+npx skills add 0xENTYPER/stackspin
+```
 
 ## Case studies
 
@@ -61,14 +91,11 @@ Three live products, each built end to end by one person: product decisions, int
 
 ## What I can build for you
 
+- **A native iOS app.** SwiftUI, widgets, subscriptions, localization and the App Store submission itself.
 - **A product from zero to launch.** Scope, interface, backend, billing and deployment handled by one person.
 - **AI agents that are safe to run.** Approval gates, bounded repairs, spend limits and a decision log. See [Reply Ops](https://github.com/0xENTYPER/reply-ops), [Scout](https://github.com/0xENTYPER/scout-agent) and [Treasury Manager](https://github.com/0xENTYPER/orbio-agent-treasury-manager).
 - **Onchain data and trading products.** Multi-chain market data, wallet PnL, token launches and non-custodial trading across EVM networks and Solana.
 - **Payments and Telegram.** Stripe subscriptions where signed webhooks decide access, plus Telegram bots and Mini Apps with verified identity.
-
-## Open source
-
-**[stackspin](https://github.com/0xENTYPER/stackspin)** is an agent skill for Claude Code, Codex and Cursor that turns a word, a logo or any picture into a spinning fake-3D pixel object. One input, one command, no 3D engine. The avatar at the top of this page was made with it.
 
 ## Engineering labs
 
@@ -88,7 +115,7 @@ Small open-source implementations of the hard parts behind the products above.
 
 ## Stack
 
-`TypeScript` · `React` · `Node.js` · `Python` · `Cloudflare Workers` · `PostgreSQL` · `SQLite` · `Stripe` · `Telegram` · `Playwright` · `Solidity`
+`TypeScript` · `React` · `Swift` · `SwiftUI` · `Node.js` · `Python` · `Cloudflare Workers` · `PostgreSQL` · `SQLite` · `Stripe` · `Telegram` · `Playwright` · `Solidity`
 
 ## Work with me
 
