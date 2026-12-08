@@ -8,7 +8,7 @@
 
 </div>
 
-> **Abstract.** Three web products live with real traffic, one iOS app approved for the App Store and one open-source agent skill. Each built end to end by one person: product decisions, interface, backend, payments, data and infrastructure.
+> **Abstract.** Three web products live with real traffic, one iOS app approved for the App Store and two open-source agent skills. Each built end to end by one person: product decisions, interface, backend, payments, data and infrastructure.
 
 ## 1. Web products
 
@@ -85,6 +85,15 @@
       <p>An agent skill for Claude Code, Codex and Cursor that turns a word, a logo or any picture into a spinning fake-3D pixel object.</p>
       <p><strong>I built:</strong> the renderer in one Python file, a standalone viewer you can drag, and the skill itself. One input, one command, no 3D engine.</p>
       <p><code>npx skills add 0xENTYPER/stackspin</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="56%"><a href="https://github.com/0xENTYPER/bigbox"><img src="assets/fig-bigbox.png" width="100%" alt="Figure 8. bigbox. Any app in a 90s software box"></a></td>
+    <td valign="middle">
+      <h3><a href="https://github.com/0xENTYPER/bigbox">bigbox</a></h3>
+      <p>An agent skill that puts any app in a 90s big-box software package and spins it in 3D: front cover, back of the box, spines and shelf wear.</p>
+      <p><strong>I built:</strong> the cover designer, the 3D turntable and the skill, in one Python file with no 3D engine.</p>
+      <p><code>npx skills add 0xENTYPER/bigbox</code></p>
     </td>
   </tr>
 </table>
