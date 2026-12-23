@@ -96,6 +96,33 @@
       <p><code>npx skills add 0xENTYPER/bigbox</code></p>
     </td>
   </tr>
+  <tr>
+    <td width="56%"><a href="https://github.com/0xENTYPER/rag-evals"><img src="assets/fig-rag-evals.png" width="100%" alt="Figure 9. rag-evals. Retrieval, measured"></a></td>
+    <td valign="middle">
+      <h3><a href="https://github.com/0xENTYPER/rag-evals">rag-evals</a></h3>
+      <p>A RAG system where the retrieval is scored: is the right chunk in the top 5? Embeddings, hybrid search, reranking with Claude, answers with citations.</p>
+      <p><strong>I built:</strong> the chunker, the retrievers, the reranker and an evaluation harness over 79 labelled questions (hit@k, MRR, nDCG).</p>
+      <p><code>python -m rag_evals eval --retriever bm25</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="56%"><a href="https://github.com/0xENTYPER/judge-loop"><img src="assets/fig-judge-loop.png" width="100%" alt="Figure 10. judge-loop. Plan, work in parallel, judge, retry"></a></td>
+    <td valign="middle">
+      <h3><a href="https://github.com/0xENTYPER/judge-loop">judge-loop</a></h3>
+      <p>A multi-agent pipeline on LangGraph: a planner splits the task, workers run in parallel, a judge grades each piece, and only what failed goes back.</p>
+      <p><strong>I built:</strong> the graph, the failure handling for rejected drafts, crashed workers and attempts that run out, and 16 tests for it.</p>
+      <p><code>python -m judge_loop demo</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="56%"><a href="https://github.com/0xENTYPER/browser-agent"><img src="assets/fig-browser-agent.gif" width="100%" alt="Figure 11. browser-agent. A goal, a real browser, one action at a time"></a></td>
+    <td valign="middle">
+      <h3><a href="https://github.com/0xENTYPER/browser-agent">browser-agent</a></h3>
+      <p>A browser agent on Claude tool use and Playwright. It sees numbered page elements, takes one action per step and stops when the goal is reached.</p>
+      <p><strong>I built:</strong> the observe and act loop, and limits enforced in code: it stays on the allowed site and never types passwords.</p>
+      <p><code>python -m browser_agent demo</code></p>
+    </td>
+  </tr>
 </table>
 
 **Table 2.** Engineering labs: small open-source implementations of the hard parts behind the products above.
